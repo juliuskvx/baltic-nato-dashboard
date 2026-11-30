@@ -1,6 +1,6 @@
 {
   "country": "Estonia",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "personnel": {
     "active": 8200,
     "reserve": 30000
@@ -101,14 +101,14 @@
     }
   ],
   "news": [
-    "Estonia estimates costs of introducing border controls with Latvia (2026-11-18).",
     "Estonia says it just launched its biggest warship (2026-11-19).",
     "MBDA and German startup Atmos team up to study space-based strike weapons (2026-11-19).",
     "Estonian-Russian border closing means overtime for Latvian border guards (2026-11-20).",
     "U.S. Air Force opens $16B engine deal to giants and startups alike (2026-11-21).",
     "Hugo Toom kerkis oma teises mängus parimaks lauavõitlejaks (2026-11-21).",
     "Renewed call for 'blood grain' transit ban in Latvia (2026-11-23).",
-    "Estonian border closure could mean lines of lorries on Latvia-Russia border (2026-11-27)."
+    "Estonian border closure could mean lines of lorries on Latvia-Russia border (2026-11-27).",
+    "Ukrainian veterans build Mockingbird to fake enemy radar signals (2026-11-30)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system + 3x additional K239 Chunmoo MLRS",
