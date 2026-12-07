@@ -1,6 +1,6 @@
 {
   "country": "Estonia",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "personnel": {
     "active": 8200,
     "reserve": 30000
@@ -19,14 +19,6 @@
     "Piorun short-range air defence launchers"
   ],
   "procurement": [
-    {
-      "item": "Estonia estimates costs of introducing border controls with Latvia",
-      "value": "€65 million",
-      "supplier": "See source",
-      "delivery": "See source",
-      "source_url": "https://eng.lsm.lv/article/society/defence/18.11.2026-estonia-estimates-costs-of-introducing-border-controls-with-latvia.a672427/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "date_reported": "2026-11-18"
-    },
     {
       "item": "Estonian-Russian border closing means overtime for Latvian border guards",
       "value": "Not disclosed",
@@ -98,17 +90,25 @@
       "delivery": "See source",
       "source_url": "https://defence-blog.com/anduril-hires-ursa-major-to-build-more-rocket-motors-for-missiles/",
       "date_reported": "2026-12-05"
+    },
+    {
+      "item": "U.S. Air Force taps 7 firms to design Reaper successor drone",
+      "value": "Not disclosed",
+      "supplier": "See source",
+      "delivery": "See source",
+      "source_url": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/",
+      "date_reported": "2026-12-07"
     }
   ],
   "news": [
-    "German spaceplane startup readies VESTA for first flight (2026-12-01).",
-    "Rinkēvičs declines to say whether Latvia should close border with Russia (2026-12-01).",
-    "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan (2026-11-30).",
     "Baltic delivery company Omniva changes hands (2026-12-02).",
     "Uuring: Eesti suudaks NATO abiga suurema osa territooriumist enda käes hoida (2026-12-02).",
     "Tsahkna: Venemaa rünnaku korral sulgeme Läänemere (2026-12-04).",
     "Mach to supply rocket motors for U.S. Air Force’s cheap missile (2026-12-05).",
-    "Anduril hires Ursa Major to build more rocket motors for missiles (2026-12-05)."
+    "Anduril hires Ursa Major to build more rocket motors for missiles (2026-12-05).",
+    "U.S. Air Force taps 7 firms to design Reaper successor drone (2026-12-07).",
+    "Lithuanian startup develops satellite-guided strike drones (2026-12-07).",
+    "U.S. Navy chief tours Blackbeard hypersonic missile maker (2026-12-07)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system + 3x additional K239 Chunmoo MLRS",
