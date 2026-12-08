@@ -1,6 +1,6 @@
 {
   "country": "Estonia",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "personnel": {
     "active": 8200,
     "reserve": 30000
@@ -101,14 +101,14 @@
     }
   ],
   "news": [
-    "Baltic delivery company Omniva changes hands (2026-12-02).",
     "Uuring: Eesti suudaks NATO abiga suurema osa territooriumist enda käes hoida (2026-12-02).",
     "Tsahkna: Venemaa rünnaku korral sulgeme Läänemere (2026-12-04).",
     "Mach to supply rocket motors for U.S. Air Force’s cheap missile (2026-12-05).",
     "Anduril hires Ursa Major to build more rocket motors for missiles (2026-12-05).",
     "U.S. Air Force taps 7 firms to design Reaper successor drone (2026-12-07).",
     "Lithuanian startup develops satellite-guided strike drones (2026-12-07).",
-    "U.S. Navy chief tours Blackbeard hypersonic missile maker (2026-12-07)."
+    "U.S. Navy chief tours Blackbeard hypersonic missile maker (2026-12-07).",
+    "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan (2026-11-30)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system + 3x additional K239 Chunmoo MLRS",
