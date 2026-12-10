@@ -1,6 +1,6 @@
 {
   "country": "Estonia",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "personnel": {
     "active": 8200,
     "reserve": 30000
@@ -101,14 +101,14 @@
     }
   ],
   "news": [
-    "Mach to supply rocket motors for U.S. Air Force’s cheap missile (2026-12-05).",
     "Anduril hires Ursa Major to build more rocket motors for missiles (2026-12-05).",
     "U.S. Air Force taps 7 firms to design Reaper successor drone (2026-12-07).",
     "Lithuanian startup develops satellite-guided strike drones (2026-12-07).",
     "U.S. Navy chief tours Blackbeard hypersonic missile maker (2026-12-07).",
     "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan (2026-11-30).",
     "Make sure your winter tyres are in good order (2026-12-09).",
-    "Neljapäeval sajab nii vihma kui ka lörtsi (2026-12-09)."
+    "Neljapäeval sajab nii vihma kui ka lörtsi (2026-12-09).",
+    "A political showdown brews over swelling trillion-dollar defense budget (2026-12-10)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system + 3x additional K239 Chunmoo MLRS",
