@@ -1,6 +1,6 @@
 {
   "country": "Lithuania",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "personnel": {
     "active": 23000,
     "reserve": 14600,
@@ -23,22 +23,6 @@
     "NASAMS air defence systems"
   ],
   "procurement": [
-    {
-      "item": "Lithuania puts mobile U.S.-made radars on NATO’s eastern edge",
-      "value": "$52.6 million",
-      "supplier": "See source",
-      "delivery": "See source",
-      "source_url": "https://defence-blog.com/lithuania-puts-mobile-u-s-made-radars-on-natos-eastern-edge/",
-      "date_reported": "2026-10-20"
-    },
-    {
-      "item": "Tree friends hope to make more tree friends in western Latvia campaign",
-      "value": "Not disclosed",
-      "supplier": "See source",
-      "delivery": "See source",
-      "source_url": "https://eng.lsm.lv/article/society/environment/27.10.2026-tree-friends-hope-to-make-more-tree-friends-in-western-latvia-campaign.a669192/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "date_reported": "2026-10-27"
-    },
     {
       "item": "GPS jamming hits almost all of NATO’s eastern flank in one day",
       "value": "Not disclosed",
@@ -102,17 +86,33 @@
       "delivery": "See source",
       "source_url": "https://eng.lsm.lv/article/society/crime/04.12.2026-eppo-digs-up-water-to-wine-or-fuel-to-oil-case-involving-latvia.a674779/?utm_source=rss&utm_campaign=rss&utm_medium=links",
       "date_reported": "2026-12-04"
+    },
+    {
+      "item": "German brigade in Lithuania to get thousands of HX-2 attack drones",
+      "value": "Not disclosed",
+      "supplier": "See source",
+      "delivery": "See source",
+      "source_url": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones/",
+      "date_reported": "2026-12-15"
+    },
+    {
+      "item": "Poland turns to M-code GPS as Russian jamming hits the Baltic region",
+      "value": "$21.1 million",
+      "supplier": "See source",
+      "delivery": "See source",
+      "source_url": "https://defence-blog.com/poland-turns-to-m-code-gps-as-russian-jamming-hits-the-baltic-region/",
+      "date_reported": "2026-12-15"
     }
   ],
   "news": [
-    "EBPO: Lietuvos ekonomika šiemet augs 2,7 proc., kitąmet – 2,3 proc (2026-12-04).",
-    "Paskelbta Lietuvos jaunimo ledo ritulio rinktinės sudėtis pasaulio čempionatui (2026-12-04).",
     "Popovienė: Lietuva ir Lenkija bendradarbiauja spręsdama tautinių mažumų švietimo klausimus (2026-12-06).",
     "Budrys: Rusija ruošiasi provokacijoms, bet Baltijos šalims tiesioginės grėsmės nėra (2026-12-06).",
     "Lithuanian startup develops satellite-guided strike drones (2026-12-07).",
     "Lietuvos futbolo rinktinės varžovus įvertinęs ekspertas – apie naująjį trenerį ir tikslus (2026-12-07).",
     "Finansų ministerija: mūsų ir EBPO prognozės dėl biudžeto deficito – sutampa (2026-12-07).",
-    "Lietuvos jaunimo ledo ritulio rinktinė IB divizione liko ketvirta (2026-12-11)."
+    "Lietuvos jaunimo ledo ritulio rinktinė IB divizione liko ketvirta (2026-12-11).",
+    "German brigade in Lithuania to get thousands of HX-2 attack drones (2026-12-15).",
+    "Poland turns to M-code GPS as Russian jamming hits the Baltic region (2026-12-15)."
   ],
   "upcoming_major_purchase": {
     "item": "Mercedes-Benz G-Class / Unimog / Zetros / Arocs military vehicle fleet",
