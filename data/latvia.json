@@ -1,6 +1,6 @@
 {
   "country": "Latvia",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "personnel": {
     "active": 17870,
     "reserve": 8000,
@@ -19,14 +19,6 @@
     "Stinger and Mistral short-range air defence"
   ],
   "procurement": [
-    {
-      "item": "Latvia and Canada to team up on military sports infrastructure",
-      "value": "Not disclosed",
-      "supplier": "See source",
-      "delivery": "See source",
-      "source_url": "https://eng.lsm.lv/article/society/defence/05.12.2026-latvia-and-canada-to-team-up-on-military-sports-infrastructure.a674861/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "date_reported": "2026-12-05"
-    },
     {
       "item": "Electric car support programme likely to be extended in Latvia",
       "value": "20 million euros",
@@ -98,17 +90,25 @@
       "delivery": "See source",
       "source_url": "https://eng.lsm.lv/article/economy/economy/16.12.2026-latvias-consumers-favour-fixed-electricity-contracts.a676378/?utm_source=rss&utm_campaign=rss&utm_medium=links",
       "date_reported": "2026-12-16"
+    },
+    {
+      "item": "Latvia could benefit from EU-India free trade agreement",
+      "value": "Not disclosed",
+      "supplier": "See source",
+      "delivery": "See source",
+      "source_url": "https://eng.lsm.lv/article/economy/economy/17.12.2026-latvia-could-benefit-from-eu-india-free-trade-agreement.a676570/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "date_reported": "2026-12-17"
     }
   ],
   "news": [
-    "Latvia to check all vehicles entering from Russia (2026-12-09).",
     "Potted Xmas trees gaining popularity in Latvia (2026-12-10).",
     "Latvia’s new drone-hunter platoon holds first live-fire drills (2026-12-11).",
     "German brigade in Lithuania to get thousands of HX-2 attack drones (2026-12-15).",
     "Poland turns to M-code GPS as Russian jamming hits the Baltic region (2026-12-15).",
     "Increased scanning brings no serious delays on Latvia-Russia border (2026-12-15).",
     "How an unknown company was at signing of Latvian-Ukrainian drone agreements (2026-12-15).",
-    "Latvia's consumers favour fixed electricity contracts (2026-12-16)."
+    "Latvia's consumers favour fixed electricity contracts (2026-12-16).",
+    "Latvia could benefit from EU-India free trade agreement (2026-12-17)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system",
