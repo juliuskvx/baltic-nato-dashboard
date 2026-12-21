@@ -1,6 +1,6 @@
 {
   "country": "Latvia",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "personnel": {
     "active": 17870,
     "reserve": 8000,
@@ -19,14 +19,6 @@
     "Stinger and Mistral short-range air defence"
   ],
   "procurement": [
-    {
-      "item": "Potted Xmas trees gaining popularity in Latvia",
-      "value": "Not disclosed",
-      "supplier": "See source",
-      "delivery": "See source",
-      "source_url": "https://eng.lsm.lv/article/society/environment/10.12.2026-potted-xmas-trees-gaining-popularity-in-latvia.a675498/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "date_reported": "2026-12-10"
-    },
     {
       "item": "German brigade in Lithuania to get thousands of HX-2 attack drones",
       "value": "Not disclosed",
@@ -98,17 +90,25 @@
       "delivery": "See source",
       "source_url": "https://eng.lsm.lv/article/society/defence/18.12.2026-no-plans-to-extend-operation-werewolf-in-latvia.a676754/?utm_source=rss&utm_campaign=rss&utm_medium=links",
       "date_reported": "2026-12-18"
+    },
+    {
+      "item": "Latvia's Citadele to be sold to UK-listed banking group",
+      "value": "EUR 580 million",
+      "supplier": "See source",
+      "delivery": "See source",
+      "source_url": "https://eng.lsm.lv/article/economy/banks/21.12.2026-latvias-citadele-to-be-sold-to-uk-listed-banking-group.a677040/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "date_reported": "2026-12-21"
     }
   ],
   "news": [
-    "How an unknown company was at signing of Latvian-Ukrainian drone agreements (2026-12-15).",
     "Latvia's consumers favour fixed electricity contracts (2026-12-16).",
     "Latvia could benefit from EU-India free trade agreement (2026-12-17).",
     "Re:Baltica: Latvian-German munitions factory is not going to happen (2026-12-18).",
     "'Safe place' signs available for public buildings in Latvia (2026-12-18).",
     "Call for changes to defence investment rules in Latvia (2026-12-18).",
     "Latvia to continue growing military capabilities next year (2026-12-18).",
-    "No plans to extend Operation Werewolf in Latvia (2026-12-18)."
+    "No plans to extend Operation Werewolf in Latvia (2026-12-18).",
+    "Latvia's Citadele to be sold to UK-listed banking group (2026-12-21)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system",
