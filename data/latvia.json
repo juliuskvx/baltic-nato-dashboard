@@ -1,6 +1,6 @@
 {
   "country": "Latvia",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "personnel": {
     "active": 17870,
     "reserve": 8000,
@@ -19,22 +19,6 @@
     "Stinger and Mistral short-range air defence"
   ],
   "procurement": [
-    {
-      "item": "Poland turns to M-code GPS as Russian jamming hits the Baltic region",
-      "value": "$21.1 million",
-      "supplier": "See source",
-      "delivery": "See source",
-      "source_url": "https://defence-blog.com/poland-turns-to-m-code-gps-as-russian-jamming-hits-the-baltic-region/",
-      "date_reported": "2026-12-15"
-    },
-    {
-      "item": "Increased scanning brings no serious delays on Latvia-Russia border",
-      "value": "Not disclosed",
-      "supplier": "See source",
-      "delivery": "See source",
-      "source_url": "https://eng.lsm.lv/article/economy/transport/15.12.2026-increased-scanning-brings-no-serious-delays-on-latvia-russia-border.a676320/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "date_reported": "2026-12-15"
-    },
     {
       "item": "How an unknown company was at signing of Latvian-Ukrainian drone agreements",
       "value": "Not disclosed",
@@ -98,17 +82,33 @@
       "delivery": "See source",
       "source_url": "https://eng.lsm.lv/article/economy/transport/22.12.2026-electric-car-aid-scheme-extended-in-latvia.a677260/?utm_source=rss&utm_campaign=rss&utm_medium=links",
       "date_reported": "2026-12-22"
+    },
+    {
+      "item": "Funds being raised for forest preservation in Latvia",
+      "value": "Not disclosed",
+      "supplier": "See source",
+      "delivery": "See source",
+      "source_url": "https://eng.lsm.lv/article/society/environment/23.12.2026-funds-being-raised-for-forest-preservation-in-latvia.a677438/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "date_reported": "2026-12-23"
+    },
+    {
+      "item": "Festive playlist: 15 new Latvian Christmas songs",
+      "value": "Not disclosed",
+      "supplier": "See source",
+      "delivery": "See source",
+      "source_url": "https://eng.lsm.lv/article/culture/music/23.12.2026-festive-playlist-15-new-latvian-christmas-songs.a677408/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "date_reported": "2026-12-23"
     }
   ],
   "news": [
-    "Latvia could benefit from EU-India free trade agreement (2026-12-17).",
-    "Re:Baltica: Latvian-German munitions factory is not going to happen (2026-12-18).",
-    "'Safe place' signs available for public buildings in Latvia (2026-12-18).",
-    "Call for changes to defence investment rules in Latvia (2026-12-18).",
     "Latvia to continue growing military capabilities next year (2026-12-18).",
     "No plans to extend Operation Werewolf in Latvia (2026-12-18).",
     "Latvia's Citadele to be sold to UK-listed banking group (2026-12-21).",
-    "Electric car aid scheme extended in Latvia (2026-12-22)."
+    "Electric car aid scheme extended in Latvia (2026-12-22).",
+    "Funds being raised for forest preservation in Latvia (2026-12-23).",
+    "Festive playlist: 15 new Latvian Christmas songs (2026-12-23).",
+    "Latvian Defence Minister's priority for 2027 is more drones (2026-12-23).",
+    "Russian POW wants to be sent to Latvian prison. Latvia doesn't want him (2026-12-22)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system",
