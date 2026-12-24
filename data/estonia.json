@@ -1,6 +1,6 @@
 {
   "country": "Estonia",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "personnel": {
     "active": 8200,
     "reserve": 30000
@@ -19,14 +19,6 @@
     "Piorun short-range air defence launchers"
   ],
   "procurement": [
-    {
-      "item": "Renewed call for 'blood grain' transit ban in Latvia",
-      "value": "Not disclosed",
-      "supplier": "See source",
-      "delivery": "See source",
-      "source_url": "https://eng.lsm.lv/article/economy/business/23.11.2026-renewed-call-for-blood-grain-transit-ban-in-latvia.a672987/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "date_reported": "2026-11-23"
-    },
     {
       "item": "Estonian border closure could mean lines of lorries on Latvia-Russia border",
       "value": "Not disclosed",
@@ -98,17 +90,25 @@
       "delivery": "See source",
       "source_url": "https://defence-blog.com/poland-turns-to-m-code-gps-as-russian-jamming-hits-the-baltic-region/",
       "date_reported": "2026-12-15"
+    },
+    {
+      "item": "Estonia receives last of 36 South Korean K9 howitzers",
+      "value": "Not disclosed",
+      "supplier": "See source",
+      "delivery": "See source",
+      "source_url": "https://defence-blog.com/estonia-receives-last-of-36-south-korean-k9-howitzers/",
+      "date_reported": "2026-12-24"
     }
   ],
   "news": [
-    "Make sure your winter tyres are in good order (2026-12-09).",
-    "Neljapäeval sajab nii vihma kui ka lörtsi (2026-12-09).",
     "A political showdown brews over swelling trillion-dollar defense budget (2026-12-10).",
     "British startup’s undersea autonomy software wins NATO spot (2026-12-13).",
     "U.S. Marine Corps to get TYR attack drones in 2027 (2026-12-14).",
     "Poland turns to M-code GPS as Russian jamming hits the Baltic region (2026-12-15).",
     "Croatian startup shows GROM unmanned vehicle (2026-12-19).",
-    "Tsahkna: Eesti ei aja agressiivset välispoliitikat (2026-12-22)."
+    "Tsahkna: Eesti ei aja agressiivset välispoliitikat (2026-12-22).",
+    "Estonia receives last of 36 South Korean K9 howitzers (2026-12-24).",
+    "Inimesi häirivad paugutid jõuavad Eestisse salakaubana Lätist ja Soomest (2026-12-24)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system + 3x additional K239 Chunmoo MLRS",
