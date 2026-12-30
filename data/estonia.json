@@ -1,6 +1,6 @@
 {
   "country": "Estonia",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "personnel": {
     "active": 8200,
     "reserve": 30000
@@ -101,14 +101,14 @@
     }
   ],
   "news": [
-    "A political showdown brews over swelling trillion-dollar defense budget (2026-12-10).",
     "British startup’s undersea autonomy software wins NATO spot (2026-12-13).",
     "U.S. Marine Corps to get TYR attack drones in 2027 (2026-12-14).",
     "Poland turns to M-code GPS as Russian jamming hits the Baltic region (2026-12-15).",
     "Croatian startup shows GROM unmanned vehicle (2026-12-19).",
     "Tsahkna: Eesti ei aja agressiivset välispoliitikat (2026-12-22).",
     "Estonia receives last of 36 South Korean K9 howitzers (2026-12-24).",
-    "Inimesi häirivad paugutid jõuavad Eestisse salakaubana Lätist ja Soomest (2026-12-24)."
+    "Inimesi häirivad paugutid jõuavad Eestisse salakaubana Lätist ja Soomest (2026-12-24).",
+    "Kiisler: valimiste eel torkab säravate poliitikute puudus eriti silma (2026-12-30)."
   ],
   "upcoming_major_purchase": {
     "item": "IRIS-T medium-range air defence system + 3x additional K239 Chunmoo MLRS",
